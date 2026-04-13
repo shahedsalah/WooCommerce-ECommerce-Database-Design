@@ -15,7 +15,7 @@ This project showcases a relational database design for an e-commerce platform i
 ## 🖼️ Entity Relationship Diagram (ERD & schema)
 ![ERD Diagram](ERD.png)
 
-![Schema](schema.png)
+![Schema](Schema.png)
 
 ## 🚀 Future Integration
 This structure is optimized to be used for **Data Analysis** (Sales forecasting, Customer segmentation) and can be easily connected to tools like **Power BI** for reporting.
